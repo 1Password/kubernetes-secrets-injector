@@ -16,6 +16,9 @@ on:
   repository_dispatch:
     types: [ok-to-test-command]
 
+permissions:
+  contents: read
+
 concurrency:
   group: >-
     ${{ github.event_name == 'pull_request' && 
